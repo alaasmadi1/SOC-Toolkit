@@ -1,0 +1,6 @@
+# SOC Toolkit uses ONLY the Python standard library (Python 3.8+). Nothing to pip install.
+# Tkinter ships with Python on Windows/macOS. On Debian/Ubuntu:  sudo apt install python3-tk
+#
+# Optional (developer/packaging only):
+#   pyinstaller   -> build_exe.bat builds a single SOC_Toolkit.exe
+#   pillow        -> dev/make_icons.py regenerates the sidebar icons
